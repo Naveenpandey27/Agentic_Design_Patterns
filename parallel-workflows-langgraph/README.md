@@ -8,7 +8,7 @@ steps don't depend on each other, this turns an N-step wait into roughly a one-s
 wait. This repo builds it from raw `asyncio` up to a dynamic multi-agent research
 system, using one running example: **research a topic with many agents at once.**
 
-> 📝 Companion article: *(add your Medium link here once published)*
+> 📝 Companion article: *[(Medium)](https://medium.com/gitconnected/parallel-agentic-workflows-running-multiple-ai-agents-concurrently-with-python-langgraph-92cbead5f93e)*
 
 ---
 
