@@ -10,7 +10,7 @@ workers and what each one does** based on the task itself. This repo builds it f
 a plain-Python loop up to a real multi-agent report generator, using LangGraph's
 `Send` API for dynamic dispatch.
 
-> 📝 Companion article: *([add your Medium link here once published](https://medium.com/ai-in-plain-english/orchestrator-worker-agents-dynamic-task-decomposition-with-ai-with-python-langgraph-e3acf1bb4cf6))*
+> 📝 Companion article: *([Medium](https://medium.com/ai-in-plain-english/orchestrator-worker-agents-dynamic-task-decomposition-with-ai-with-python-langgraph-e3acf1bb4cf6))*
 
 ---
 
